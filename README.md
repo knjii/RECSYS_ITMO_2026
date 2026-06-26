@@ -10,7 +10,7 @@ Local RAG project with:
 ## Project Structure
 
 ```text
-rag_textbook/
+RECSYS_ITMO_2026/
 |-- src/
 |   |-- ingest.py
 |   |-- query.py
@@ -25,10 +25,7 @@ rag_textbook/
 |   |-- settings.py
 |   `-- utils.py
 |-- documents/
-|   |-- pdf_docs/          # knowledge base PDFs (ignored in git)
-|   `-- markdown_docs/     # knowledge base MD/TXT (ignored in git)
-|-- deepeval_artifacts/
-|   `-- rag_eval_inputs.json
+|   |-- ker/          # knowledge base and eval statistics
 |-- .env.example
 |-- requirements.txt
 `-- README.md
