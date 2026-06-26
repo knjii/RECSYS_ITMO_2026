@@ -1,0 +1,198 @@
+{
+  "precision_at_3": 0.3704,
+  "coverage": 0.9,
+  "diversity_score": 1.0,
+  "novelty_score": 0.0,
+  "covered_no_recommendation_accuracy": 1.0,
+  "recommended_global_documents": [
+    "g11_logistic_regression_intro",
+    "g12_logistic_probability",
+    "g13_logistic_loss_regularization",
+    "g15_thresholds_confusion_matrix",
+    "g16_precision_recall_f1",
+    "g17_roc_auc",
+    "g18_decision_trees",
+    "g19_kmeans_clustering",
+    "g20_pca_decomposition"
+  ],
+  "cases": [
+    {
+      "query_id": "q01",
+      "scenario": "covered_linear_regression",
+      "user_id": "u_student_01",
+      "expected_global_doc_ids": [],
+      "recommendation_needed": false,
+      "local_coverage_score": 0.772,
+      "recommended_doc_ids": []
+    },
+    {
+      "query_id": "q02",
+      "scenario": "covered_loss",
+      "user_id": "u_student_01",
+      "expected_global_doc_ids": [],
+      "recommendation_needed": false,
+      "local_coverage_score": 0.7752,
+      "recommended_doc_ids": []
+    },
+    {
+      "query_id": "q03",
+      "scenario": "covered_optimization",
+      "user_id": "u_student_01",
+      "expected_global_doc_ids": [],
+      "recommendation_needed": false,
+      "local_coverage_score": 0.772,
+      "recommended_doc_ids": []
+    },
+    {
+      "query_id": "q04",
+      "scenario": "covered_normalization",
+      "user_id": "u_student_05",
+      "expected_global_doc_ids": [],
+      "recommendation_needed": false,
+      "local_coverage_score": 0.8104,
+      "recommended_doc_ids": []
+    },
+    {
+      "query_id": "q05",
+      "scenario": "gap_logistic_regression",
+      "user_id": "u_student_01",
+      "expected_global_doc_ids": [
+        "g11_logistic_regression_intro",
+        "g12_logistic_probability"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.5155,
+      "recommended_doc_ids": [
+        "g11_logistic_regression_intro",
+        "g13_logistic_loss_regularization",
+        "g12_logistic_probability"
+      ]
+    },
+    {
+      "query_id": "q06",
+      "scenario": "gap_sigmoid",
+      "user_id": "u_student_02",
+      "expected_global_doc_ids": [
+        "g12_logistic_probability"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.377,
+      "recommended_doc_ids": [
+        "g12_logistic_probability",
+        "g11_logistic_regression_intro",
+        "g15_thresholds_confusion_matrix"
+      ]
+    },
+    {
+      "query_id": "q07",
+      "scenario": "gap_classification_loss",
+      "user_id": "u_student_02",
+      "expected_global_doc_ids": [
+        "g13_logistic_loss_regularization"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.5434,
+      "recommended_doc_ids": [
+        "g13_logistic_loss_regularization",
+        "g15_thresholds_confusion_matrix",
+        "g16_precision_recall_f1"
+      ]
+    },
+    {
+      "query_id": "q08",
+      "scenario": "gap_confusion_matrix",
+      "user_id": "u_student_03",
+      "expected_global_doc_ids": [
+        "g15_thresholds_confusion_matrix"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.3511,
+      "recommended_doc_ids": [
+        "g15_thresholds_confusion_matrix",
+        "g17_roc_auc",
+        "g12_logistic_probability"
+      ]
+    },
+    {
+      "query_id": "q09",
+      "scenario": "gap_f1",
+      "user_id": "u_student_03",
+      "expected_global_doc_ids": [
+        "g16_precision_recall_f1"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.3523,
+      "recommended_doc_ids": [
+        "g16_precision_recall_f1",
+        "g12_logistic_probability",
+        "g17_roc_auc"
+      ]
+    },
+    {
+      "query_id": "q10",
+      "scenario": "gap_roc_auc",
+      "user_id": "u_student_03",
+      "expected_global_doc_ids": [
+        "g17_roc_auc"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.3425,
+      "recommended_doc_ids": [
+        "g17_roc_auc",
+        "g11_logistic_regression_intro",
+        "g15_thresholds_confusion_matrix"
+      ]
+    },
+    {
+      "query_id": "q11",
+      "scenario": "gap_decision_tree",
+      "user_id": "u_student_05",
+      "expected_global_doc_ids": [
+        "g18_decision_trees"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.4526,
+      "recommended_doc_ids": [
+        "g18_decision_trees",
+        "g11_logistic_regression_intro",
+        "g19_kmeans_clustering"
+      ]
+    },
+    {
+      "query_id": "q12",
+      "scenario": "gap_kmeans",
+      "user_id": "u_student_04",
+      "expected_global_doc_ids": [
+        "g19_kmeans_clustering"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.3968,
+      "recommended_doc_ids": [
+        "g19_kmeans_clustering",
+        "g18_decision_trees",
+        "g20_pca_decomposition"
+      ]
+    },
+    {
+      "query_id": "q13",
+      "scenario": "gap_pca",
+      "user_id": "u_student_04",
+      "expected_global_doc_ids": [
+        "g20_pca_decomposition"
+      ],
+      "recommendation_needed": true,
+      "local_coverage_score": 0.347,
+      "recommended_doc_ids": [
+        "g20_pca_decomposition",
+        "g18_decision_trees",
+        "g19_kmeans_clustering"
+      ]
+    }
+  ],
+  "user_test_metrics": {
+    "acceptance_rate": 0.8333,
+    "avg_usefulness_score": 4.3333,
+    "avg_test_score_gain": 3.0,
+    "events": 6
+  }
+}

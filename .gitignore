@@ -40,6 +40,7 @@ converted_for_rag/
 
 # Knowledge base content (keep folder structure local-only)
 documents/*
+!documents/ker/
 !documents/pdf_docs/
 !documents/markdown_docs/
 documents/pdf_docs/*

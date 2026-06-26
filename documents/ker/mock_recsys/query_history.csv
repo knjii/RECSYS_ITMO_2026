@@ -1,0 +1,61 @@
+user_id,query_id,question,intended_doc_id,recommendation_needed,local_coverage_score,best_local_doc_id,recommended_doc_ids
+u_student_01,u01_q01,Как интерпретировать коэффициент weight в простой регрессионной модели?,l02_linear_regression,1,0.468,l02_linear_regression,g12_logistic_probability|g17_roc_auc|g16_precision_recall_f1
+u_student_01,u01_q02,Почему bias позволяет линии регрессии не проходить через ноль?,l02_linear_regression,1,0.4665,l02_linear_regression,g12_logistic_probability|g11_logistic_regression_intro|g16_precision_recall_f1
+u_student_01,u01_q03,Как residual показывает ошибку численного прогноза?,l03_linear_regression_loss,1,0.4646,l03_linear_regression_loss,g17_roc_auc|g15_thresholds_confusion_matrix|g16_precision_recall_f1
+u_student_01,u01_q04,Почему squared loss сильнее штрафует большие промахи модели?,l03_linear_regression_loss,0,0.6316,l03_linear_regression_loss,
+u_student_01,u01_q05,"Что произойдет с обучением, если learning rate слишком большой?",l05_linear_hyperparameters,0,0.5736,l05_linear_hyperparameters,
+u_student_01,u01_q06,Как batch size влияет на шумность обновления gradient descent?,l05_linear_hyperparameters,0,0.6803,l05_linear_hyperparameters,
+u_student_01,u01_q07,Почему train loss недостаточен для вывода о качестве модели?,l08_generalization_overfitting_intro,0,0.5564,l08_generalization_overfitting_intro,
+u_student_01,u01_q08,Как L2 penalty ограничивает слишком большие веса?,l10_l2_regularization,0,0.625,l10_l2_regularization,
+u_student_01,u01_q09,Когда regression baseline лучше начать с простой linear model?,l02_linear_regression,1,0.512,l02_linear_regression,g11_logistic_regression_intro|g18_decision_trees|g12_logistic_probability
+u_student_01,u01_q10,Как validation split помогает выбирать lambda для regularization?,l09_dataset_split,0,0.5925,l10_l2_regularization,
+u_student_01,u01_q11,Почему log loss полезнее MSE для вероятностей класса?,g13_logistic_loss_regularization,1,0.5326,l03_linear_regression_loss,g13_logistic_loss_regularization|g11_logistic_regression_intro|g12_logistic_probability
+u_student_01,u01_q12,"Чем decision tree полезно, если зависимость признаков нелинейная?",g18_decision_trees,1,0.3956,l02_linear_regression,g18_decision_trees|g12_logistic_probability|g11_logistic_regression_intro
+u_student_02,u02_q01,Как positive class отличается от negative class в бинарной задаче?,g14_classification_intro,1,0.4425,l01_ml_intro,g14_classification_intro|g15_thresholds_confusion_matrix|g11_logistic_regression_intro
+u_student_02,u02_q02,Почему вероятность logistic model сравнивают с classification threshold?,g12_logistic_probability,1,0.4083,l01_ml_intro,g11_logistic_regression_intro|g12_logistic_probability|g15_thresholds_confusion_matrix
+u_student_02,u02_q03,Как logit связан с sigmoid output?,g12_logistic_probability,1,0.3679,l02_linear_regression,g12_logistic_probability|g11_logistic_regression_intro|g15_thresholds_confusion_matrix
+u_student_02,u02_q04,Что значит уверенная неправильная probability prediction?,g13_logistic_loss_regularization,1,0.4035,l02_linear_regression,g15_thresholds_confusion_matrix|g11_logistic_regression_intro|g12_logistic_probability
+u_student_02,u02_q05,Как false positive влияет на практическое решение классификатора?,g15_thresholds_confusion_matrix,1,0.4155,l06_numerical_data_intro,g15_thresholds_confusion_matrix|g12_logistic_probability|g16_precision_recall_f1
+u_student_02,u02_q06,"Когда лучше снижать threshold, если важен поиск positives?",g15_thresholds_confusion_matrix,1,0.3662,l04_gradient_descent,g16_precision_recall_f1|g12_logistic_probability|g17_roc_auc
+u_student_02,u02_q07,Почему accuracy может выглядеть высокой на несбалансированных классах?,g16_precision_recall_f1,1,0.4127,l06_numerical_data_intro,g16_precision_recall_f1|g15_thresholds_confusion_matrix|g17_roc_auc
+u_student_02,u02_q08,Как recall показывает долю найденных положительных объектов?,g16_precision_recall_f1,1,0.3328,l02_linear_regression,g16_precision_recall_f1|g17_roc_auc|g15_thresholds_confusion_matrix
+u_student_02,u02_q09,Что показывает true positive rate на ROC curve?,g17_roc_auc,1,0.3576,l09_dataset_split,g17_roc_auc|g15_thresholds_confusion_matrix|g16_precision_recall_f1
+u_student_02,u02_q10,Почему AUC оценивает качество ранжирования без выбора порога?,g17_roc_auc,1,0.3929,l09_dataset_split,g17_roc_auc|g16_precision_recall_f1|g15_thresholds_confusion_matrix
+u_student_02,u02_q11,Как linear regression и logistic regression используют разные типы labels?,g11_logistic_regression_intro,0,0.5784,l02_linear_regression,
+u_student_02,u02_q12,Зачем классификационной модели нужна probability calibration?,g13_logistic_loss_regularization,1,0.4459,l01_ml_intro,g12_logistic_probability|g14_classification_intro|g13_logistic_loss_regularization
+u_student_03,u03_q01,Как precision отвечает на вопрос о качестве positive predictions?,g16_precision_recall_f1,1,0.3672,l08_generalization_overfitting_intro,g16_precision_recall_f1|g12_logistic_probability|g15_thresholds_confusion_matrix
+u_student_03,u03_q02,Когда false negatives опаснее false positives?,g15_thresholds_confusion_matrix,1,0.3682,l08_generalization_overfitting_intro,g12_logistic_probability|g16_precision_recall_f1|g17_roc_auc
+u_student_03,u03_q03,Почему F1 объединяет precision и recall в одну метрику?,g16_precision_recall_f1,1,0.3586,l03_linear_regression_loss,g16_precision_recall_f1|g17_roc_auc|g12_logistic_probability
+u_student_03,u03_q04,Как confusion matrix помогает увидеть тип ошибки модели?,g15_thresholds_confusion_matrix,1,0.4367,l08_generalization_overfitting_intro,g15_thresholds_confusion_matrix|g17_roc_auc|g11_logistic_regression_intro
+u_student_03,u03_q05,Что означает площадь под ROC curve?,g17_roc_auc,1,0.4302,l08_generalization_overfitting_intro,g17_roc_auc|g12_logistic_probability|g11_logistic_regression_intro
+u_student_03,u03_q06,Почему threshold меняет баланс между FP и FN?,g15_thresholds_confusion_matrix,1,0.4403,l08_generalization_overfitting_intro,g15_thresholds_confusion_matrix|g12_logistic_probability|g11_logistic_regression_intro
+u_student_03,u03_q07,Как оценивать классификатор при class imbalance?,g16_precision_recall_f1,1,0.3604,l08_generalization_overfitting_intro,g16_precision_recall_f1|g12_logistic_probability|g11_logistic_regression_intro
+u_student_03,u03_q08,Зачем сравнивать TPR и FPR на разных порогах?,g17_roc_auc,1,0.4051,l09_dataset_split,g17_roc_auc|g12_logistic_probability|g15_thresholds_confusion_matrix
+u_student_03,u03_q09,Почему log loss штрафует уверенные ошибки сильнее?,g13_logistic_loss_regularization,0,0.5905,l03_linear_regression_loss,
+u_student_03,u03_q10,Как threshold выбирают под стоимость ошибок?,g15_thresholds_confusion_matrix,1,0.3619,l03_linear_regression_loss,g12_logistic_probability|g15_thresholds_confusion_matrix|g17_roc_auc
+u_student_03,u03_q11,Почему одной accuracy мало для медицинской классификации?,g16_precision_recall_f1,1,0.3431,l08_generalization_overfitting_intro,g16_precision_recall_f1|g15_thresholds_confusion_matrix|g11_logistic_regression_intro
+u_student_03,u03_q12,Как ROC-AUC помогает сравнить две модели классификации?,g17_roc_auc,1,0.4345,l08_generalization_overfitting_intro,g17_roc_auc|g12_logistic_probability|g15_thresholds_confusion_matrix
+u_student_04,u04_q01,Почему K заранее задает количество clusters в K-means?,g19_kmeans_clustering,1,0.4365,l05_linear_hyperparameters,g19_kmeans_clustering|g18_decision_trees|g20_pca_decomposition
+u_student_04,u04_q02,Как centroid обновляется после назначения объектов кластеру?,g19_kmeans_clustering,1,0.3483,l02_linear_regression,g19_kmeans_clustering|g18_decision_trees|g14_classification_intro
+u_student_04,u04_q03,Почему scaling features важен перед clustering?,g19_kmeans_clustering,1,0.4962,l07_normalization,g19_kmeans_clustering|g20_pca_decomposition|g18_decision_trees
+u_student_04,u04_q04,Что показывает inertia при разбиении объектов на группы?,g19_kmeans_clustering,1,0.427,l09_dataset_split,g19_kmeans_clustering|g16_precision_recall_f1|g18_decision_trees
+u_student_04,u04_q05,Как PCA выбирает направления максимальной variance?,g20_pca_decomposition,1,0.3315,l02_linear_regression,g20_pca_decomposition|g18_decision_trees|g17_roc_auc
+u_student_04,u04_q06,Почему principal components ортогональны?,g20_pca_decomposition,1,0.327,l02_linear_regression,g20_pca_decomposition|g18_decision_trees|g19_kmeans_clustering
+u_student_04,u04_q07,Как explained variance помогает выбрать число компонентов?,g20_pca_decomposition,1,0.3699,l08_generalization_overfitting_intro,g20_pca_decomposition|g18_decision_trees|g19_kmeans_clustering
+u_student_04,u04_q08,Когда dimensionality reduction уменьшает шум в признаках?,g20_pca_decomposition,1,0.4019,l07_normalization,g20_pca_decomposition|g18_decision_trees|g12_logistic_probability
+u_student_04,u04_q09,Почему unsupervised learning работает без labels?,g19_kmeans_clustering,1,0.529,l01_ml_intro,g19_kmeans_clustering|g18_decision_trees|g14_classification_intro
+u_student_04,u04_q10,Чем clustering отличается от classification?,g19_kmeans_clustering,1,0.501,l01_ml_intro,g14_classification_intro|g11_logistic_regression_intro|g15_thresholds_confusion_matrix
+u_student_04,u04_q11,Как PCA можно использовать перед визуализацией данных?,g20_pca_decomposition,1,0.4141,l06_numerical_data_intro,g20_pca_decomposition|g18_decision_trees|g19_kmeans_clustering
+u_student_04,u04_q12,Почему начальные centroids могут менять результат K-means?,g19_kmeans_clustering,1,0.3584,l06_numerical_data_intro,g19_kmeans_clustering|g18_decision_trees|g20_pca_decomposition
+u_student_05,u05_q01,Когда decision tree лучше линейной модели для табличных данных?,g18_decision_trees,1,0.4015,l06_numerical_data_intro,g18_decision_trees|g20_pca_decomposition|g17_roc_auc
+u_student_05,u05_q02,Как split node делит feature space по условию?,g18_decision_trees,1,0.4499,l07_normalization,g18_decision_trees|g19_kmeans_clustering|g20_pca_decomposition
+u_student_05,u05_q03,Почему глубокое дерево решений склонно к overfitting?,g18_decision_trees,1,0.4739,l10_l2_regularization,g18_decision_trees|g20_pca_decomposition|g19_kmeans_clustering
+u_student_05,u05_q04,Как leaf node хранит prediction для classification?,g18_decision_trees,1,0.4328,l02_linear_regression,g18_decision_trees|g11_logistic_regression_intro|g14_classification_intro
+u_student_05,u05_q05,Как normalization влияет на алгоритмы расстояний?,l07_normalization,1,0.5037,l07_normalization,g19_kmeans_clustering|g15_thresholds_confusion_matrix|g12_logistic_probability
+u_student_05,u05_q06,Почему data leakage портит честность test score?,l09_dataset_split,0,0.5702,l09_dataset_split,
+u_student_05,u05_q07,Как train validation test split помогает сравнивать подходы?,l09_dataset_split,0,0.7506,l09_dataset_split,
+u_student_05,u05_q08,Когда L2 regularization может привести к underfitting?,l10_l2_regularization,0,0.7089,l10_l2_regularization,
+u_student_05,u05_q09,Как PCA помогает ускорить последующую модель?,g20_pca_decomposition,1,0.3901,l01_ml_intro,g20_pca_decomposition|g18_decision_trees|g11_logistic_regression_intro
+u_student_05,u05_q10,Почему decision trees называют интерпретируемыми моделями?,g18_decision_trees,1,0.3613,l01_ml_intro,g18_decision_trees|g20_pca_decomposition|g12_logistic_probability
+u_student_05,u05_q11,Как min-max scaling отличается от z-score scaling?,l07_normalization,0,0.7625,l07_normalization,
+u_student_05,u05_q12,Почему nonlinear dependencies трудно описать одной прямой?,g18_decision_trees,1,0.3746,l02_linear_regression,g18_decision_trees|g20_pca_decomposition|g19_kmeans_clustering

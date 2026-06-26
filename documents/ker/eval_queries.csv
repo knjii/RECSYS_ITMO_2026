@@ -1,0 +1,14 @@
+query_id,user_id,question,expected_global_doc_ids,scenario
+q01,u_student_01,Как linear regression использует weight и bias?,,covered_linear_regression
+q02,u_student_01,Зачем нужен MSE loss в регрессии?,,covered_loss
+q03,u_student_01,Как gradient descent подбирает веса модели?,,covered_optimization
+q04,u_student_05,Что такое z-score normalization?,,covered_normalization
+q05,u_student_01,"Почему для бинарной классификации нужна logistic regression, а не linear regression?",g11_logistic_regression_intro|g12_logistic_probability,gap_logistic_regression
+q06,u_student_02,Как sigmoid превращает output модели в probability класса?,g12_logistic_probability,gap_sigmoid
+q07,u_student_02,Почему для classification используют log loss вместо MSE?,g13_logistic_loss_regularization,gap_classification_loss
+q08,u_student_03,"Чем отличаются true positive, false positive и false negative?",g15_thresholds_confusion_matrix,gap_confusion_matrix
+q09,u_student_03,"Что такое precision, recall и F1 score?",g16_precision_recall_f1,gap_f1
+q10,u_student_03,Как ROC-AUC оценивает классификатор при разных thresholds?,g17_roc_auc,gap_roc_auc
+q11,u_student_05,Какая модель подойдет для нелинейной зависимости и if-then правил?,g18_decision_trees,gap_decision_tree
+q12,u_student_04,Как K-means группирует объекты без labels и что такое inertia?,g19_kmeans_clustering,gap_kmeans
+q13,u_student_04,Зачем нужен PCA для снижения размерности и explained variance?,g20_pca_decomposition,gap_pca
