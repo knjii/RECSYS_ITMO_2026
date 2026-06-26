@@ -1,0 +1,86 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local models and data
+models/
+chroma_db/
+chroma_db_stress/
+chroma_db_ker/
+output/
+output_docling/
+converted_for_rag/
+
+# Knowledge base content (keep folder structure local-only)
+documents/*
+!documents/pdf_docs/
+!documents/markdown_docs/
+documents/pdf_docs/*
+documents/markdown_docs/*
+!documents/pdf_docs/.gitkeep
+!documents/markdown_docs/.gitkeep
+
+# DeepEval and run artifacts
+.deepeval/
+deepeval_artifacts/*
+!deepeval_artifacts/rag_eval_inputs.json
+!deepeval_artifacts/.gitkeep
+chat_history/
+archive/
+graph_indexing/metrics/*
+!graph_indexing/metrics/.gitkeep
+
+# Legacy and experimental directories not needed in main repo
+rag_eval/
+ai_rag_tutor/
+src/parse_test/
+src/preflight.py
+src/documents/
+src/ollama_test/
+src/app.py
+src/vectorization_stress_test.py
+src/backfill_graph_from_chroma.py
+# src/pdf_processing_test.ipynb
+# src/test_sql.ipynb
+pdf_parsing/
+_tmp_agentic_graph_rag
+
+graph_indexing/metrics/*
+учебники_для_оценки/*
+
+# Local notebooks (can be removed from ignore if you want to version notebooks)
+*.ipynb
+last_prompt.txt
+ket_query_test.txt
+rag_eval_inputs_2.txt
+successful_indexing.txt
+last_ket_indexing_logs.txt
+hypotheses_and_experiments.md
+sprints.md
